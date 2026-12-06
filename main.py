@@ -2,6 +2,7 @@
 """Entry for make.fun bounty "One Line, 2027".
 
 Prints the entry exactly as submitted.
+The entry is printed verbatim, exactly as the judge will read it.
 Deterministic, no network access in the default path.
 
 Usage:
